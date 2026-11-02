@@ -1,0 +1,89 @@
+********************************************************************************
+*                                  Toys Dream                                  *
+*                     English Translation Patch Materials                      *
+********************************************************************************
+
+This package contains the source materials (code/art/script) for Stargood
+Translations' English translation project for the PlayStation game Toys Dream.
+
+I hope it's obvious, but since it now apparently has to be said or everyone will
+assume otherwise: Everything in this project is entirely human-made. Yes, the
+translation too. I spent a lot of time learning Japanese and I'll be damned if
+I'm not going to do something with that knowledge.
+
+                    ****************************************
+                    *          Build Instructions          *
+                    ****************************************
+
+The build system is only set up for Unix-like systems, though none of the
+code is fundamentally dependent on this and could be ported with a bit of
+effort. You'll need GCC, libpng, and ImageMagick (the "convert" utility), as
+well as any dependencies of armips.
+
+You'll first need a disc image of Toys Dream. It should match the following
+specifications:
+
+  Redump name: Toys Dream
+  CRC32:       0b3ff4cd
+  MD5:         41ab68ae1fda0d5dd70f95d3533923c2
+  SHA-1:       6e158b879625e09d6bda44cd96c339cd9eea4c33
+
+In order to build, you'll need to extract the various resources from the disc
+and put them in the "toys/disc" folder in a particular configuration. Most
+of the work can be done automatically with the "discanalyze" utility included
+with discaster. Assuming you have a single-file disc image in BIN format called
+"toys.bin", copy it to the "toys" folder and then do this:
+
+$ cd toys
+$ make -C../discaster
+$ ../discaster/discanalyze toys.bin disc
+
+Next, extract the required data assets from the files like so:
+
+$ ./dump_rsrc.sh
+
+Finally:
+
+$ ./build.sh
+
+build.sh should then build all the necessary tools and output the built disc
+image in BIN+CUE format as "toys_build.bin" and "toys_build.cue".
+
+If you want to modify the project, check build.sh to see where the resources
+that get inserted into the game are coming from.
+
+Other things to note:
+
+  - The first time the translation is built, it will perform a rather
+  lengthy analysis to generate a text compression dictionary that's
+  specifically optimized for the translated script. To avoid having to
+  repeat this, the generated dictionary is cached and reused on subsequent
+  runs of build.sh. If you modify the script, you'll want to delete the file
+  "out/script/script_dictionary_2b.bin"; the dictionary will then be regenerated
+  with your changes taken into account, resulting in better compression.
+
+  - Translated game text is taken from the file
+  "toys/script/en/script.csv". This file is just an output from the online
+  editing system used to create the translation, so it lacks any kind of
+  formatting and isn't terribly convenient to work with. If you want to edit the
+  script, you should convert "script/en/script_deduplicated.csv" (which contains
+  all the same data as the regular script.csv, but with duplicate text stored
+  using cell aliases) to your preferred high-level spreadsheet format and apply
+  whatever formatting you wish to make it look prettier. You can also delete
+  the column containing JSON-formatted data, as this is only used by the online
+  editor and isn't part of the local build process.
+
+                    ****************************************
+                    *              Licensing               *
+                    ****************************************
+
+See COPYING. Basically, everything by me (Supper) is GPLv3, and everything else
+is under the terms of whoever wrote it.
+
+                    ****************************************
+                    *               Credits                *
+                    ****************************************
+
+                                Supper -- Hacking & Translation
+                                cccmar -- Editing & Testing
+                           Oddoai-sama -- Testing
