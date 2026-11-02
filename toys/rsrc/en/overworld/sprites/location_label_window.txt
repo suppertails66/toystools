@@ -1,0 +1,53 @@
+# character EN nametag sprite identifiers
+# grp sheet 28, grp 0
+# sprite sheet 30, item 14
+# palette 22
+
+[Component_0]
+# dstXOffset=-8
+# dstYOffset=-8
+# w=8
+# h=16
+dstXOffset=-8
+dstYOffset=-10
+w=8
+h=20
+texpage=0x15
+clut=0x3E
+srcX=0xE0
+# srcY=0x10
+srcY=0x0C
+dummy=0x0
+
+[Component_1]
+# dstXOffset=-4
+# dstYOffset=-8
+# w=8
+# h=16
+dstXOffset=-4
+dstYOffset=-10
+w=8
+h=20
+texpage=0x15
+clut=0x3E
+srcX=0xE8
+# srcY=0x10
+srcY=0x0C
+dummy=0x0
+
+[Component_2]
+# dstXOffset=0
+# dstYOffset=-8
+# w=8
+# h=16
+dstXOffset=0
+dstYOffset=-10
+w=8
+h=20
+texpage=0x15
+clut=0x3E
+srcX=0xF0
+# srcY=0x10
+srcY=0x0C
+dummy=0x0
+

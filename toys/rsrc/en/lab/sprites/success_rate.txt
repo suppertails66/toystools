@@ -1,0 +1,29 @@
+# success rate sprite identifiers
+# grp sheet 29, grp 0
+# sprite sheet 35, item 21
+# palette 17
+
+[Component_0]
+dstXOffset=-72
+dstYOffset=-32
+# w=72
+# h=24
+w=112
+h=16
+texpage=0xC
+clut=0x1D3D
+srcX=0x90
+srcY=0xA8
+dummy=0x0
+
+[Component_1]
+dstXOffset=48
+dstYOffset=24
+w=24
+h=16
+texpage=0xC
+clut=0x1D3D
+srcX=0x90
+srcY=0xC0
+dummy=0x0
+

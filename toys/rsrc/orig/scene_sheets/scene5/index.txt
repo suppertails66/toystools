@@ -1,0 +1,9 @@
+[Properties]
+numDefs=2
+
+[Def_0]
+name=item0.txt
+
+[Def_1]
+name=item1.txt
+

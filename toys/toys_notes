@@ -1,0 +1,584 @@
+1470 is a 4bpp image file for the credits text. (as is 1471)
+seems to be something similar to standard TIM but definitely distinct.
+1432 is an 8bpp background for an interior scene.
+
+- 2b count of contained graphics?
+- 2b count of contained palettes?
+- item identifier list.
+  graphics come first, then palettes, all using the same specifier format.
+  each entry is:
+  - 2b gpu dst lo ("low halfword = offset within line in halfwords? (e.g. 0x200 = 0x400 bytes)")
+  - 2b gpu dst hi ("top halfword = line number (0x800-byte "page")?")
+  - 2b pitch (width/2 for 8bpp, width/4 for 4bpp)
+  - 2b height
+  - 4b src bitmap offset within file
+
+
+1427 contains background and CG graphics for what's probably part of pete's ending
+1428 contains sprite graphics and subtitles for what's probably part of pete's ending
+1429 is a graphics index for both of the above
+  - 4b numentries
+  - entry header list:
+    - 4b count of subcomponents
+      - entries with 1 here are 16 bytes, 2 = 32, etc.?
+    - 4b src offset within file
+  - entry format (spaced 16 bytes apart regardless of actual size?):
+    - 2b x-offset? signed
+    - 2b y-offset? signed
+    - 2b texpage?
+        GP0(E1h) - Draw Mode setting (aka "Texpage")
+
+        0-3   Texture page X Base   (N*64) (ie. in 64-halfword steps)    ;GPUSTAT.0-3
+        4     Texture page Y Base   (N*256) (ie. 0 or 256)               ;GPUSTAT.4
+        5-6   Semi Transparency     (0=B/2+F/2, 1=B+F, 2=B-F, 3=B+F/4)   ;GPUSTAT.5-6
+        7-8   Texture page colors   (0=4bit, 1=8bit, 2=15bit, 3=Reserved);GPUSTAT.7-8
+        9     Dither 24bit to 15bit (0=Off/strip LSBs, 1=Dither Enabled) ;GPUSTAT.9
+        10    Drawing to display area (0=Prohibited, 1=Allowed)          ;GPUSTAT.10
+        11    Texture Disable (0=Normal, 1=Disable if GP1(09h).Bit0=1)   ;GPUSTAT.15
+                (Above might be chipselect for (absent) second VRAM chip?)
+        12    Textured Rectangle X-Flip   (BIOS does set this bit on power-up...?)
+        13    Textured Rectangle Y-Flip   (BIOS does set it equal to GPUSTAT.13...?)
+        14-23 Not used (should be 0)
+        24-31 Command  (E1h)
+    - 2b clut src addr
+    - 1b src x within target texture page?
+    - 1b src y within target texture page?
+    - 1b width?
+    - 1b height?
+
+stuff like 196/200 is probably text or script data?
+begins with index of 4b offsets within file = start of data
+data itself is 2b LE control codes and literal ids?
+
+== functions ==
+80016178 = handler function for e.g. non-area part of overworld move message
+80016230 = addPrintString_80016230
+80016308 = addPrintString_80016308
+80017C7C = getRequestsAvailableInArea?
+80018670 = getRequestStatus?
+8001A79C = renderCursorSelectedObjLabel?
+8001C9F0 = printNumToWindow
+8001D7A8 = getWindowXy
+8001EB98 = renderRequestStatusIcon
+80027044 = print overworld move message area name
+8002A378 = addWindow?
+8002A760 = setUpWindowEnLabelSprite
+8002D6E4 = handleActiveWindows??
+8002E23C = "addDynamicWindow" (not actually called explicitly)
+80065E8C = renderSpriteFromSheet??
+80066BE4 = updateAndRenderActiveText
+80066CA0 = addAndInitStdTextPrintState
+80066FCC = renderTexturedPoly4p (used exclusively for text printing?)
+80067164 = updateScriptPrintingPos
+80067350 = renderScriptCurrentCharacters
+800676DC = renderNum
+
+== memory ==
+8006A910 = buttons pressed?
+8006A914 = buttons triggered?
+8006A918 = buttons considered "triggered" for menus?
+           (including repeat logic?)
+80070C30 = half: item completion rate, expressed as a value from 0 to 1000?
+80071D68 = overworld: camera x-pos
+80071D6C = overworld: camera y-pos
+80071B2C = pointer to linked list of windows???
+           NULL if none
+80074568 = countdown timer for end-of-turn idle period (after all characters have moved)
+8007457C = in-game timer?
+80074594 = user settings word.
+           various speed settings are packed into this.
+80074B98 = button "function" array for menus.
+           set at boot, used for "everything", and probably never changed.
+  80074B98 = buttons which trigger "up" response
+  80074B9A = buttons which trigger "down" response
+  80074B9C = buttons which trigger "left" response
+  80074B9E = buttons which trigger "right" response
+80074E70 = countdown timer for item get messages on overworld
+80074E74 = countdown timer for stat up messages on overworld?
+80074E78 = countdown timer for pause between road finding popup and message?
+80077140 = max stats struct (size 0xD8)
+  - or actually, this may just be the current character's stats struct?
+    functions for e.g. adjusting stamina seem to be hardcoded to this slot.
+  +0x00 = 80077140 = max character id (0)
+  +0x04 = 80077144 = max current stamina?
+  +0x0C = 8007714C = max perception (road-finding skill)
+  +0x10 = 80077150 = half: max reputation
+  +0x16 = 80077156 = max machine
+  80077158 = max energy
+  8007715A = max gadget
+  8007715C = max electric
+  8007715E = max chemical
+  80077160 = max design
+  +0x38 = start of held item list, 0x80 bytes (32 slots).
+          each slot is:
+          - 2b item id
+          - 2b item quantity
+  +0xB8 = equipped item 1 id
+  +0xBA = equipped item 2 id
+80077218 = mio stats struct
+  80077228 = half: mio reputation
+800772F0 = beretta stats struct
+  80077300 = half: beretta reputation
+800773C8 = pete stats struct
+  800773D4 = pete perception (road-finding skill)
+  800773D8 = half: pete reputation
+80077974 = selected area on overworld?
+80078FEC = also rendering parity????
+80079108 = start of a struct?
+  80079108 = lab reputation
+             (plot progression counter)
+8007910C = current player money
+800796BE = half: x-position of final digit of last number printed?
+8007A698 = countdown timer for movement delay on overworld action resolution
+8007A704 = countdown timer for "final delay" on overworld action resolution
+8007A708 = countdown timer for (e.g.?) stamina recovery delay on overworld action resolution
+           - or rather, this is the max amount of stamina to regain, and it's added
+             each frame until it reaches zero or the character's stamina is full
+8007A70C = countdown timer for "success" message on item creation
+8007AB48/8007AB5C = MasterRenderStruct? (alternated each frame for double buffering?)
+8007B290 = pointer to top of heap?
+8007B2A0 = pointer to linked list of active text structs.
+           if not NULL, points to a struct where +0x60 = pointer to next link
+           in list, or NULL if end of list.
+8007B590 = current state num.
+           this determines e.g. the handler called in 80012F64.
+8007F094 = current rendering parity (0 or 1), i.e. which buffer is currently "back"?
+           - if 0, current MasterRenderStruct is at 8007AB48;
+             otherwise, 8007AB5C
+8007FA94 = current program num
+           - for at least program 01, if this has changed at the end of the update
+             loop, loop is broken so new program can start?
+
+== data ==
+80068638 = table of location label window widths for each area.
+           e.g. 0x80068672 is the width for the lab.
+           why hardcode this?
+           well, at least it'll happily accept arbitrary values.
+
+item 0x182 = ボルネリ
+
+== structs ==
+
+TextPrintState
+  +0x00 = ? pointer
+  +0x04 = pointer to another struct
+          +0x04 = pointer to script file base
+  +0x08 = scriptBaseRenderHalfPos (base position in script in halfwords)
+          text is rendered starting from this point up until scriptHalfPos,
+          which is how delayed printing is handled
+  +0x0C = scriptHalfPos (current position in script in halfwords)
+  +0x10 = script id
+  +0x14 = half: x-pos
+  +0x16 = half: y-pos
+  +0x18 = half: character width+x-spacing
+  +0x1A = half: character height (+y-spacing?)
+  +0x24 = half: printing delay counter?
+  +0x26 = half: priority? (target position for insertion in depth order table)
+          ...except changing this seems to have no effect??
+  +0x28 = half: clut (typically 0x323F)
+  +0x2A = ?
+  +0x2C = half: alt clut??
+  +0x30 = ?
+  +0x34 = ?
+  +0x58 = ? 4b flags?
+  +0x60 = pointer to next link in text list
+
+IntermediateRenderStruct
+  +0x18 = pointer to some top-level rendering state struct (swapped out each frame
+          for double buffering)
+          +0x00 = ?
+          +0x04 = pointer to base of depth ordering table?
+          +0x08 = ?
+          +0x0C = ?
+          +0x10 = pointer to head of rendering list?
+  +0x1C = pointer, set to +0x04 of +0x18 (base of depth ordering table)
+
+75ca4
+
+== script format ==
+
+control codes:
+  F000 = blank space
+  F001 = linebreak
+  F002 = clear text and reset position to default
+  F003 = speed override?
+         - 2b speed?
+           - 0 = instant?
+           - 0xFFFF = default speed?
+  F004 = wait? no params
+  F005 = ? some sort of position offset?
+         never used
+         - 2b? ?
+         - 2b? ?
+  F006 = text color??
+         - 2b ?
+  F007 = ? no params, never used
+  F008 = set portrait?
+         - 2b? ?
+         - 2b? ?
+  FFFF = terminator
+
+font table:
+0152 = 0422 = 変???
+  - 0152 is definitely 変. need to check context for 0422.
+01A4 = 0347 = 況
+01CA ~= 03F0 = 備???
+  - this is probably wrong (the glyphs are different), but i can't find anything
+    that more closely resembles 01CA.
+020C = 0214 = 横
+026B = 02C9 = 質
+026C = 02CA = 実
+0286 = 05FF = 060A = 酒???
+  - glyphs differ, probably wrong
+029D = 02A1 = 所
+029E = 02B9 = 除
+02B0 = 02BB = 消
+02B7 = 02CB = 色
+0326 = 0329 = 促
+035E = 0375 = 直
+041E ~= 0675 ~= 壁???
+  - probably all different but terrible font makes it impossible to distinguish
+    the bottom part
+  - 067D is 璧
+04F9 = 05A8 = 再???
+  - glyphs differ, probably wrong
+0518 = 053D = 騒
+0641 = 064C = 略???
+  - glyphs differ, possibly left side is something different
+
+not used
+  03D5 = ???, but isn't used anywhere?
+  03D8 = ???, but isn't used anywhere?
+  03DB = ???, but isn't used anywhere?
+  03F0 = ???, but isn't used anywhere?
+  0408 = ???, but isn't used anywhere?
+         - this seems to be 葡, which is the ぶ in ぶどう.
+           game actually writes that in katakana.
+  0422 = 変, but isn't used?
+  0458 = ???, but isn't used anywhere?
+  04A8
+  04AE
+  05D2
+  05FF = 酒
+  0630
+  064C
+  0671
+  0675
+
+other
+  043B apparently must be 望 as in 望遠鏡, though it barely resembles it
+
+uncertain, but used in game
+  0474 = 養, i think?
+         used as [0474]卵器. clearly does not match 孵卵器 or 造卵器.
+  0658 = 聖?
+         only used for the name of the item [0658]者の車, with no context
+         in the dialogue.
+         check preview image shown when creating.
+
+is script_182_str_0x9BE bugged?
+unless this line uses a different font somehow, it appears to contain gibberish
+immediately after the nametag.
+
+== files ==
+10 = font graphic
+11 = font sheet specifiers?
+     header:
+       - 2b default clut == 0x323F?
+       - 1b fixed width of each entry?
+       - 1b fixed height of each entry?
+     entries of form:
+       - 1b texpage num?
+       - 1b ? always 0?
+       - 1b src x
+       - 1b src y
+13 = ?
+     - 0x23DC is specifier for the laboratory window.
+       +0C = w (fixed)
+       +0E = nominal h (zero, presumably because this varies dynamically)
+
+16 = first graphic is options menu, others are probably related stuff
+
+22 = save/load menu (title screen?)
+     - uses alternate text encoding
+
+24 = title screen graphics.
+     mixed 4bpp and 8bpp in the same graphic; we always love to see that.
+     well, i probably wrote something to handle it back in dandy.
+
+26 = 900 graphics (all 4bpp 32x24?) and 900 palettes.
+     maybe overworld? can't easily identify at a glance.
+
+28 = overworld interface grp
+29 = lab research interface grp
+30-35 = some sprite sheet identifiers
+  - 30 = overworld sprite sheet identifiers?
+         e.g. first entry = cursor
+
+36-41 = various "common" script files
+  - 36 = interface and menu strings.
+         also includes location names.
+  - 37 = location names (with many ダミー entries)
+  - 38 = item names, plus a few menu options?
+  - 39 = "ダミー"
+  - 40 = "ダミー"
+  - 41 = request names, descriptions, success messages, and failure messages
+         (in that order).
+         looks like there are 207 in total.
+  - 42 = some debug display?
+
+49-66 = pqes sound effects
+
+73-80 = portrait packs
+~81-232 = pairs of script files + something else?
+233-375 = stills for location backgrounds
+376-404? = more portrait packs
+
+1008+ contains graphic resources for a tutorial for a demo version
+
+== script file summary ==
+  22 = save/load menu?
+       - this apparently uses a separate font with different kanji
+  36-42 = system/interface
+  82-230, even numbers only = location visit dialogue?
+  1478-1776, even numbers only = dialogue-based event scenes
+
+== "subtitled" cutscenes ==
+values given here are for the graphic pack containing the subtitle graphics
+and the corresponding sprite sheet index
+1024/1029 (intro 1)
+1034/1037 (intro 2)
+1041/1046 (intro 3)
+1051/1054 (intro 4)
+1059/1062 (?)
+1066/1067 (? appears to duplicate of part of intro 4, with no sprite index)
+1070/1073
+1078/1081
+1086/1089
+1094/1097
+1101/1106
+1111/1116
+1121/1124
+1129/1134
+1139/1144
+1149/1154
+1160/1165
+1170/1173
+1177/1182
+1188/1191
+1195/1198
+1203/1206
+1211/1214
+1218/1221
+1225/1228
+1233/1236
+1240/1243
+1247/1250
+1254/1257
+1261/1264
+1269/1272
+1276/1279
+1283/1284
+1287/1288
+1291/1294
+1298/1301
+1305/1306
+1310/1313
+1317/1320
+1324/1325
+1328/1329
+1332/1335
+1339/1342
+1346/1347
+1351/1354
+1358/1361
+1365/1366
+1369/1370
+1373/1376
+1380/1383
+1387/1390
+1394/1395
+1399/1402
+1406/1409
+1413/1414
+1417/1418
+1421/1424
+1428/1429
+1433/1436
+1440/1443
+1447/1448
+1451/1452
+1455/1458
+1463/1466
+
+and credits in 1470/1471. 1474 is index.
+
+
+IMGNUM=425 && make psx_rawimg_transfmt && ./psx_rawimg_transfmt rsrc_raw/grppack/${IMGNUM}/grp/000.png "test_${IMGNUM}.png" 4 8 && ./psx_img_colorize "test_${IMGNUM}.png" "rsrc_raw/grppack/${IMGNUM}/pal/000.bin" "test_${IMGNUM}_color.png" 8
+
+98144
+74DB4
+779CC
+77E84
+
+15D538
+
+== TODO ==
+- apply left-space kerning for relevant glyphs in at least the italic fonts.
+  i may not be pedantic enough to do inter-word kerning, but this just looks
+  uneven.
+
+== scenario structure ==
+
+phase 1: intro (~16% of the script)
+  phase 1a
+    - completion requirement: complete incubator quest
+  * debt #2 becomes available
+  phase 1b
+    - completion requirement: complete well quest
+  * at this point, repaying debt #1 (10000 EC) and debt #2 (20000 EC) is mandatory because it unlocks コルバ, which contains quests and shop items needed for progression
+  
+  hidden stuff
+    - unlock jim's house by talking to the farmer across the lake.
+      MUST BE DONE PROMPTLY OR DIALOGUE CHANGES AND AREA WON'T BE UNLOCKED.
+      (ever, apparently)
+
+phase 2: mountain bandits (~8% of the script)
+  * debt #3 becomes available
+  phase 2a
+    - completion requirement: ?
+  * must pay debts #3, #4, #5 to unlock roads to eastern mines
+  
+  hidden stuff
+  - talking to girl in treho plaza unlocks hair-growing doll invention
+  - talk to youth association leader to get access to a logging area
+  - talk to bartender at whig town bar to generate vineyard at bakery
+  - after bandits routed, talk to youth association leader to unlock hideout
+  - talking to girl in treho plaza again unlocks crying doll invention
+  
+
+phase 3: mines
+
+  * must pay debts #6-7
+  
+  hidden stuff
+  - talk to plantation woman to unlock vineyard
+  - buy illegal shit from the guy at the mining plaza (only available for a rather short window before he gets arrested)
+  
+phase 4: race
+
+  hidden stuff
+  - talk to sawmill manager to get vineyard access
+  
+  * must pay debts #8-12
+  
+phase 5: 
+
+  phase 5a: pre-daily sun
+    do some stuff, eventually unlock jukebox/conveyor belt/clock requests;
+    completing any of those three advances to phase 5b
+  
+    request locations
+      - cronmel: bar
+      - cronmel lab: lab
+      - cronmel lab: neo veloce
+      - cronmel lab: president's office
+      - suburban residential area (of cronmel): street corner
+      - preston: daily sun
+      - colchester: hospital
+      - colchester: lab
+      - giant warehouses: warehouse two
+      - helogate: bar
+      - caines: bar
+      - caines harbor: bar
+  
+    new supplies
+      - cronmel lab, mine: ボーキサイト、マグネシウム、シリコン
+      - preston, library: 自動書記設計図、コンベアー設計図
+      - suburban factories (of patrick), parts center: 超精密工具セット、はんだ
+      - coastal farm: 甘いブドウ
+      - giant warehouses, warehouse 1: 煙草、葉巻、ナイロン
+      - giant warehouses, warehouse 2: 煙草、葉巻
+      - caines, street corner: 磁石
+  
+  phase 5b: post-daily sun
+  
+    removed request locations:
+      - suburban residential area (of cronmel): street corner
+    new request locations:
+      - suburban residential area (of cronmel): printing press
+      - helogate: headquarters
+      - caines harbor: caines headquarters
+      - caines harbor: shipyard
+    
+    areas with new requests:
+      - cronmel lab: neo veloce
+      - preston: daily sun
+      - colchester: hospital
+      - giant warehouses: warehouse two
+      - helogate: bar
+        - also starts selling tobacco leaves
+  
+    hidden stuff:
+      - talk to wakmann's butler to get access to patrick studio interior
+  
+  phase 5c: border bridge
+    
+    areas with new requests:
+      - cronmel lab: neo veloce
+      - preston: daily sun
+      - colchester: university hospital
+    
+    hidden stuff:
+      - talk to guy at hospital to get cyborg surgery plans
+    
+== lab reputation progression thresholds ==
+
+20+ = debt claim #2; pay this off to unlock corba
+40+ = debt claim #3
+80+ = debt claim #4
+  - plot event: bandits begin
+100+ = debt claim #5; pay this off to unlock eastern mines (and by extension cement, needed to make concrete, needed to make the upgraded blast furnace, which is the bottleneck for making motor vehicles)
+  - plot event: bandits end
+120+ = debt claim #6
+150+ = debt claim #7
+160+ = debt claim #8
+180+ = debt claim #9
+200+ = debt claim #10
+  - plot event: motors on sale in whig town
+220+ = debt claim #11
+240+ = debt claim #12
+  - plot event: chemicals on sale in whig town
+
+246 is a plot chokepoint: you must do the 秘密兵器 mission to proceed, and passing puts you on max's route. if you fail it, then when lab reputation reaches 300, veloce gains three new missions which each give a huge boost to a particular non-max character's reputation (and i believe taking them is mandatory to reach the unlock thresholds for the requests which lead to those characters' routes).
+
+260+ = debt claim #13; pay this off to unlock western part of map
+280+ = debt claim #14
+300+ = debt claim #15
+  - plot event: daily sun
+  - requests at cronmel residential area street corner can no longer be taken after this point!
+310+? = debt claim #16
+320+? = debt claim #17
+330+? = debt claim #18
+340+? = debt claim #19
+
+349 is a plot chokepoint. next required mission is 打ち上げ花火の調達.
+  - if mio's reputation is >= 26, request 幻のワイン becomes available at potter's hut, which governs route selection:
+    - if passed, enter mio route
+    - if failed, enter beretta route
+    - if ignored, enter pete route (passing or failing this request immediately removes wakmann's mansion to ensure you don't proceed on pete's route)
+  - i believe doing this strictly requires that the mandatory 秘密兵器 mission was failed, as mio's reputation threshold for unlocking 幻のワイン can't be met without taking the 鋼鉄のボディの調達 request at veloce (in its original location).
+  - after 打ち上げ花火の調達 is completed, requests at potter's hut are no longer available, preventing route change
+  
+360+? = debt claim #20
+  - plot event: bridge announcement
+380+? = debt claim #21
+400+ = debt claim #22
+430+ = debt claim #23
+    
+== request-specific unlocks ==
+
+井戸の修理 = zinc at southern mine
+黒色火薬の調達３ = 永久磁石 at eastern mine (setting off electronics revolution)
+汲水ポンプの作成１ = patrick mine
+

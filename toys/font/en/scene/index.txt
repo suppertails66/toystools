@@ -1,0 +1,647 @@
+[Properties]
+numChars=160
+charsPerRow=16
+gridW=20
+gridH=20
+#noKerning=1
+autoKerningMode=cross
+autoKerningOffset=-2
+
+#==============================
+# kerning settings
+#==============================
+
+[AutoKerningTuneSym_a_R]
+-1=v/w/x
+1=N/f/i/k/l/m/u/x
+2=c
+
+[AutoKerningTuneSym_b_R]
+# real font wants a -1 on "tb" here, but with no inter-character blending,
+# we can't make that look good
+-1=F/G/L/M/P/Y
+
+[AutoKerningTuneSym_c_R]
+-1=v/w
+1=N/f/i/k/l/m/u/x
+2=c
+[AutoKerningTuneSym_c_L]
+-1=g/i/m/n/p/q/r/s/u/v/w/x/y/z
+-2=a/c/d/e/é/j/o
+
+[AutoKerningTuneSym_d_R]
+-1=v/w
+1=N/f/i/k/l/m/u
+2=c
+
+[AutoKerningTuneSym_e_R]
+-1=q/v/w/x
+1=N/f/i/k/l/m/u/x
+2=c
+
+[AutoKerningTuneSym_é_R]
+-1=q/v/w/x
+1=N/f/i/k/l/m/u/x
+2=c
+
+[AutoKerningTuneSym_f_R]
+-1=F/G/L/P
+1=W
+[AutoKerningTuneSym_f_L]
+-2=a/c/d/e/é/g/j/o/q
+
+[AutoKerningTuneSym_g_R]
+-1=n/v/w
+1=N/c/f/i/l/m/u
+[AutoKerningTuneSym_g_L]
+-1=e/f/i/j/m/n/p/r/t/u/v/w/x/y
+
+[AutoKerningTuneSym_h_R]
+# orig wants "Ph"/"th" -1, but that won't look good here
+-1=F/G/L/M/Y
+
+[AutoKerningTuneSym_i_R]
+# orig wants "Pi" -1
+-1=F/G/L
+1=J/W/c
+[AutoKerningTuneSym_i_L]
+-1=a/c/d/e/é/g/j/o/q/u/v/w/y
+
+[AutoKerningTuneSym_j_R]
+1=A/B/C/D/E/H/I/K/M/N/O/Q/R/S/T/U/V/X/Y/Z/b/f/i/j/k/l/m/n/p/r/s/u/v/w/x/y/z
+2=J/W/c
+[AutoKerningTuneSym_j_L]
+-1=j
+
+[AutoKerningTuneSym_k_R]
+# orig wants "Pk"/"tk" -1
+-1=F/G/L/M/Y
+[AutoKerningTuneSym_k_L]
+-1=a/b/c/d/e/é/f/g/h/i/j/k/l/m/n/o/q/r/s/t/u/v/w/x/y/z
+
+[AutoKerningTuneSym_l_R]
+# orig wants "Pl"/"Tl" -1
+-1=F/G/L/M/Y
+[AutoKerningTuneSym_l_L]
+-1=a/c/d/e/é/g/j/o/q/u/v/w/y
+
+[AutoKerningTuneSym_m_R]
+-1=G/L
+1=J/c
+[AutoKerningTuneSym_m_L]
+-1=b/h/i/j/k/l/m/n/r/v/w/x/y
+-2=a/c/d/e/é/g/o/q/u
+
+[AutoKerningTuneSym_n_R]
+-1=G/L
+1=J/c
+[AutoKerningTuneSym_n_L]
+-1=j/y
+-2=v/w
+
+[AutoKerningTuneSym_o_R]
+-1=a/g/h/k/n/q/v/w/x
+1=N/f/i/k/l/m/u/x
+2=c
+[AutoKerningTuneSym_o_L]
+-1=v/w/x/y
+
+[AutoKerningTuneSym_p_R]
+-1=G/L
+1=J/c
+#[AutoKerningTuneSym_p_L]
+#-1=a/c/d/e/é/f/g/j/o/q/s/t/v/w/x/y
+
+[AutoKerningTuneSym_q_R]
+1=N/c/f/i/k/l/m/u/x
+[AutoKerningTuneSym_q_L]
+-1=u
+
+[AutoKerningTuneSym_r_R]
+-1=G/L
+1=J/c
+[AutoKerningTuneSym_r_L]
+-1=a/c/d/e/g/h/j/k/l/o/q
+1=b/h/k/l
+
+[AutoKerningTuneSym_s_R]
+# orig wants "ts" -1
+-1=G/L/v/w/x
+1=C/J/c
+[AutoKerningTuneSym_s_L]
+-1=j
+
+[AutoKerningTuneSym_t_R]
+-1=F/G/L/P
+1=B/J/P/W
+
+[AutoKerningTuneSym_u_R]
+-1=G
+1=E/J/K/N/R/U/X/Z/c/i/k/l/u
+2=m
+[AutoKerningTuneSym_u_L]
+-1=a/c/d/e/é/g/j/o/q/u/v/w/y
+
+[AutoKerningTuneSym_v_R]
+-1=a/e/é/o/p/q
+1=B/I/J/L/N/R/S/c/e/é/i/k/l/m/o/p/x/z
+2=A/C/K/X/Z/n/u
+[AutoKerningTuneSym_v_L]
+-1=i/m/n/p/r/u/v/w/x/y
+-2=j
+
+[AutoKerningTuneSym_w_R]
+-1=a/e/é/o/p/q
+1=B/I/J/L/N/R/S/c/e/é/i/k/l/m/o/p/u/x
+2=A/C/K/X/Z/n
+[AutoKerningTuneSym_w_L]
+-1=i/m/n/p/r/u/v/w/x/y
+-2=j
+
+[AutoKerningTuneSym_x_R]
+-1=L/a/e/é/o/p/q
+1=B/C/F/I/J/K/L/M/O/Q/R/S/c/e/é/o/p/x
+[AutoKerningTuneSym_x_L]
+-1=a/b/c/d/e/é/g/h/i/k/l/m/n/o/p/q/r/u/v/w/x/y
+-2=j
+
+[AutoKerningTuneSym_y_R]
+-1=a
+1=I/J/L/N/O/Q/R/c/i/k/l/m/n/x
+2=K/X/Z/u
+[AutoKerningTuneSym_y_L]
+#-1=i/m/n/p
+-1=j
+
+[AutoKerningTuneSym_z_R]
+-1=L
+1=C/F/G/J/c
+[AutoKerningTuneSym_z_L]
+-1=j
+
+
+
+[AutoKerningTuneSym_G_L]
+-1=a/c/d/e/é/g/o/q
+
+[AutoKerningTuneSym_I_L]
+-1=b/h/i/j/k/l/m/n/r/v/w/x/y
+#1=a/c/d/e/é/g/o/q
+
+[AutoKerningTuneSym_J_L]
+-1=i/m/n/p/r/s/u/v/w/x/y/z
+-2=j
+#1=a/c/d/e/é/g/o/q
+
+[AutoKerningTuneSym_K_L]
+-1=b/h/i/j/k/l/m/n/r/u/v/w/x
+-2=y
+#1=a/c/d/e/é/g/o/q
+
+[AutoKerningTuneSym_L_L]
+-1=a/c/d/e/é/g/o/q
+
+[AutoKerningTuneSym_M_L]
+-1=j/x
+1=k/l
+
+[AutoKerningTuneSym_N_L]
+-1=a/c/d/e/é/g/j/o/q/u/v/w/y
+1=f/t
+
+[AutoKerningTuneSym_O_L]
+-1=j/x/y
+
+[AutoKerningTuneSym_P_L]
+#1=a/c/d/e/é/f/g/j/o/q/s
+
+[AutoKerningTuneSym_Q_L]
+-1=a/c/d/e/é/g/j/m/n/o/p/q/s/u/v/w/x/y
+
+[AutoKerningTuneSym_R_L]
+-1=b/h/i/j/k/l/m/n/r/u/v/w/x/y/z
+
+[AutoKerningTuneSym_S_L]
+-1=j/v/w/x
+
+[AutoKerningTuneSym_T_L]
+#-1=b/h/j/k/l
+1=a/c/d/e/é/g/o/q/s
+
+[AutoKerningTuneSym_U_L]
+-1=b/h/k/l/u
+1=f/t
+
+[AutoKerningTuneSym_V_L]
+-1=b/h/k/l
+1=f/t
+#1=a/c/d/e/é/g/m/n/o/p/q/r/s/u/v/w/x/y/z
+
+[AutoKerningTuneSym_W_R]
+2=A
+[AutoKerningTuneSym_W_L]
+# why does the original font space W so widely? it doesn't look even at all
+#2=a/c/d/e/é/g/m/n/o/p/q/r/s/u/v/w/x/y/z
+-2=i
+-1=b/h/j/k/l
+
+[AutoKerningTuneSym_X_L]
+#1=a/c/d/e/é/g/o/q
+-1=b/h/i/j/k/l/m/n/r/u/v/w/x/y/z
+
+[AutoKerningTuneSym_Y_L]
+#2=a/c/d/e/é/g/m/n/o/p/q/r/s/u/v/w/x/y/z
+1=a/c/d/e/é/g/m/n/o/p/q/r/s/u/v/w/x/y/z
+
+
+
+[AutoKerningTuneSym_'_R]
+#-2=K/T/Y/Z/f/k/r
+#-1=A/B/C/D/E/F/H/L/N/O/P/Q/R/S/U/V/W/X/a/b/c/d/e/é/g/h/n/o/p/q/s/t/u/v/w/x/y/z
+# orig actually wants "t'" -1 for some reason (it looks terrible)
+-1=Y/d/h/k/m/n/o
+[AutoKerningTuneSym_'_L]
+#-2=j
+#-1=A/B/C/D/E/F/G/H/I/J/K/L/M/N/O/P/Q/R/S/T/U/V/W/X/Y/Z/a/b/c/d/e/é/f/g/h/i/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z
+-1=a/c/d/e/g/m/n/o/p/q/r/s/u/v/w/x/y/z
+
+[AutoKerningTuneSym_._R]
+-1=L
+1=C/G/J/U/c/e/é/f/g/i/j/l/o/q/r/t/v/w/y
+2=D/O/P/T/Y
+3=V/W
+4=F
+
+[AutoKerningTuneSym_._L]
+-1=J
+#0=A/B/C/D/E/F/G/H/I/K/L/M/N/O/P/Q/R/S/T/U/V/W/X/Y/Z/a/b/c/d/e/é/f/g/h/i/j/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z
+
+[AutoKerningTuneSym_}_R]
+1=?
+
+[AutoKerningTuneSym_..._R]
+-1=L
+1=C/G/J/U/c/e/é/f/g/i/j/l/o/q/r/t/v/w/y
+2=D/O/P/T/Y
+3=V/W
+4=F
+
+[AutoKerningTuneSym_..._L]
+-1=J
+
+[AutoKerningTuneSym_,_R]
+1=A/B/D/E/H/I/K/M/N/R/S/X/Y/Z/b/c/e/é/f/g/i/j/l/p/q/s/w/y
+2=C/G/J/U/Y/v
+3=O/P/T
+4=F/V/W
+
+[AutoKerningTuneSym_!_R]
+# orig wants "t!" -1 (looks terrible)
+#0=T/Y/f/r
+1=A/B/C/D/E/H/I/J/K/N/O/Q/R/S/T/U/V/W/X/Z/a/b/c/d/e/é/f/g/h/i/j/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z/!/?
+2=...
+
+[AutoKerningTuneSym_?_R]
+#0=K/T/Y/f/r
+#1=A/B/C/D/E/H/I/J/K/N/O/Q/R/S/T/U/V/W/X/Z/a/b/c/d/e/é/f/g/h/i/j/k/l/m/n/o/p/q/r/s/u/v/w/x/y/z
+-1=a/b/c/d/e/g/h/k/m/n/o/p/q/r/s/u/v/w/x/y/z/...
+
+#==============================
+# character settings
+#==============================
+
+# space
+
+[symchar_ ]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=5
+
+# digits
+
+[symchar_[numspace]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_0]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_1]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_2]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_3]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_4]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_5]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_6]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_7]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_8]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_9]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+[symchar_{]
+#noKerningIfFirst=1
+#noKerningIfSecond=1
+extraKerningIfLeft=1
+
+[symchar_}]
+#noKerningIfFirst=1
+#noKerningIfSecond=1
+#extraKerningIfRight=1
+
+[symchar_`]
+extraKerningIfRight=1
+#noKerningIfFirst=1
+#noKerningIfSecond=1
+
+# "."
+[symchar_.]
+noKerningIfFirst=1
+extraKerningIfRight=-1
+
+# ','
+[symchar_,]
+noKerningIfFirst=1
+#noKerningIfSecond=1
+#advanceWidth=4
+extraKerningIfRight=-1
+
+# '!'
+[symchar_!]
+noKerningIfFirst=1
+noKerningIfSecond=1
+extraKerningIfRight=-1
+
+# '?'
+[symchar_?]
+noKerningIfFirst=1
+noKerningIfSecond=1
+extraKerningIfRight=-1
+
+# "'"
+[symchar_']
+noKerningIfFirst=1
+noKerningIfSecond=1
+#extraKerningIfRight=-1
+extraKerningIfLeft=-1
+
+# ';'
+[symchar_;]
+noKerningIfFirst=1
+noKerningIfSecond=1
+extraKerningIfRight=-1
+
+# ':'
+[symchar_:]
+noKerningIfFirst=1
+noKerningIfSecond=1
+extraKerningIfRight=-1
+
+# '...'
+[symchar_...]
+noKerningIfFirst=1
+extraKerningIfRight=-1
+
+[symchar_×]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+#[symchar_…]
+#noKerningIfFirst=1
+#noKerningIfSecond=1
+#advanceWidth=12
+
+# hyphen
+[symchar_-]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+# em dash
+[symchar_—]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+# en dash
+[symchar_–]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_[icon_machine]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_energy]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_gadget]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_electric]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_chemical]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_design]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_blueprint]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_tool]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_toy]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_alcohol]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[icon_material]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[ec]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[button_o]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[button_x]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[button_tri]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+[symchar_[button_sq]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=12
+
+# [symchar_B]
+# extraKerningIfRight=1
+# [symchar_D]
+# extraKerningIfRight=1
+# [symchar_E]
+# extraKerningIfRight=1
+# [symchar_F]
+# extraKerningIfRight=1
+# [symchar_H]
+# extraKerningIfRight=1
+# [symchar_I]
+# extraKerningIfRight=1
+# [symchar_K]
+# extraKerningIfRight=1
+# [symchar_L]
+# extraKerningIfRight=1
+# [symchar_M]
+# extraKerningIfRight=1
+# [symchar_N]
+# extraKerningIfRight=1
+# [symchar_P]
+# extraKerningIfRight=1
+# [symchar_R]
+# extraKerningIfRight=1
+# [symchar_U]
+# extraKerningIfRight=1
+# [symchar_b]
+# extraKerningIfRight=1
+# [symchar_h]
+# extraKerningIfRight=1
+# [symchar_i]
+# extraKerningIfRight=1
+# [symchar_j]
+# extraKerningIfRight=1
+# [symchar_k]
+# extraKerningIfRight=1
+# [symchar_l]
+# extraKerningIfRight=1
+# [symchar_m]
+# extraKerningIfRight=1
+# [symchar_n]
+# extraKerningIfRight=1
+# [symchar_p]
+# extraKerningIfRight=1
+# [symchar_r]
+# extraKerningIfRight=1
+# [symchar_u]
+# extraKerningIfRight=1
+
+# fixed spaces
+
+[symchar_[1px]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=3
+
+[symchar_[4px]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=6
+
+[symchar_[8px]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=10
+
+# nbsp
+
+[symchar_[nbsp]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=3
+
+[symchar_&]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_*]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_/]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_%]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_[-]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=8
+
+[symchar_[<]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=8
+
+[symchar_[>]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+advanceWidth=8
+
+[symchar_=]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_[#]]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_¥]
+noKerningIfFirst=1
+noKerningIfSecond=1
+
+[symchar_♥]
+noKerningIfFirst=1
+noKerningIfSecond=1

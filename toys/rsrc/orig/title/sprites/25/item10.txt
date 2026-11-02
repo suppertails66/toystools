@@ -1,0 +1,11 @@
+[Component_0]
+dstXOffset=-44
+dstYOffset=-8
+w=88
+h=16
+texpage=0xC
+clut=0x3C
+srcX=0x0
+srcY=0xE0
+dummy=0x0
+

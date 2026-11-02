@@ -1,0 +1,32 @@
+[Graphic_000]
+filename=grp/000.png
+gpuDstLo=576
+gpuDstHi=256
+pitch=128
+height=256
+format=4bpp
+
+# subtitle palette
+[Palette_000]
+filename=pal/000.bin
+# this is intended to go to x-pos 992.
+# however, it goes to 960 instead (and is probably overwritten by the
+# entry below).
+# the only reason that scene32, which uses this, displays correctly is that it's
+# always preceded in-game by scene31, which loads the same palette to the
+# correct location.
+#gpuDstLo=960
+gpuDstLo=992
+gpuDstHi=0
+pitch=16
+height=1
+format=rgb
+
+[Palette_001]
+filename=pal/001.bin
+gpuDstLo=960
+gpuDstHi=0
+pitch=16
+height=1
+format=rgb
+

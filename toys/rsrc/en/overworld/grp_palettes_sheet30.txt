@@ -1,0 +1,2325 @@
+sprite 0
+  == component 0 == 
+  palNum: 1
+
+sprite 1
+  == component 0 == 
+  palNum: 24
+  == component 1 == 
+  palNum: 24
+  == component 2 == 
+  palNum: 24
+  == component 3 == 
+  palNum: 24
+
+sprite 2
+  == component 0 == 
+  palNum: 9
+  == component 1 == 
+  palNum: 9
+
+sprite 3
+  == component 0 == 
+  palNum: 23
+  == component 1 == 
+  palNum: 23
+  == component 2 == 
+  palNum: 23
+  == component 3 == 
+  palNum: 23
+  == component 4 == 
+  palNum: 23
+  == component 5 == 
+  palNum: 23
+  == component 6 == 
+  palNum: 23
+  == component 7 == 
+  palNum: 23
+  == component 8 == 
+  palNum: 23
+
+sprite 4
+  == component 0 == 
+  palNum: 7
+  == component 1 == 
+  palNum: 7
+  == component 2 == 
+  palNum: 7
+  == component 3 == 
+  palNum: 7
+  == component 4 == 
+  palNum: 7
+  == component 5 == 
+  palNum: 7
+  == component 6 == 
+  palNum: 7
+  == component 7 == 
+  palNum: 7
+  == component 8 == 
+  palNum: 7
+  == component 9 == 
+  palNum: 7
+  == component 10 == 
+  palNum: 7
+  == component 11 == 
+  palNum: 7
+
+sprite 5
+  == component 0 == 
+  palNum: 10
+  == component 1 == 
+  palNum: 11
+  == component 2 == 
+  palNum: 12
+  == component 3 == 
+  palNum: 13
+  == component 4 == 
+  palNum: 14
+  == component 5 == 
+  palNum: 15
+  == component 6 == 
+  palNum: 16
+  == component 7 == 
+  palNum: 17
+  == component 8 == 
+  palNum: 18
+  == component 9 == 
+  palNum: 19
+  == component 10 == 
+  palNum: 20
+  == component 11 == 
+  palNum: 21
+
+sprite 6
+  == component 0 == 
+  palNum: 8
+
+sprite 7
+  == component 0 == 
+  palNum: 3
+
+sprite 8
+  == component 0 == 
+  palNum: 100
+  == component 1 == 
+  palNum: 101
+  == component 2 == 
+  palNum: 102
+  == component 3 == 
+  palNum: 103
+  == component 4 == 
+  palNum: 98
+  == component 5 == 
+  palNum: 99
+  == component 6 == 
+  palNum: 97
+  == component 7 == 
+  == component 8 == 
+  == component 9 == 
+  == component 10 == 
+  == component 11 == 
+
+sprite 9
+  == component 0 == 
+  palNum: 22
+  == component 1 == 
+  palNum: 22
+  == component 2 == 
+  palNum: 22
+  == component 3 == 
+  palNum: 22
+  == component 4 == 
+  palNum: 22
+  == component 5 == 
+  palNum: 22
+  == component 6 == 
+  palNum: 22
+  == component 7 == 
+  palNum: 22
+  == component 8 == 
+  palNum: 22
+  == component 9 == 
+  palNum: 22
+  == component 10 == 
+  palNum: 22
+  == component 11 == 
+  palNum: 22
+
+sprite 10
+  == component 0 == 
+  palNum: 29
+
+sprite 11
+  == component 0 == 
+  palNum: 28
+  == component 1 == 
+  palNum: 28
+  == component 2 == 
+  palNum: 28
+  == component 3 == 
+  palNum: 28
+  == component 4 == 
+  palNum: 28
+  == component 5 == 
+  palNum: 28
+  == component 6 == 
+  palNum: 28
+  == component 7 == 
+  palNum: 28
+  == component 8 == 
+  palNum: 28
+  == component 9 == 
+  palNum: 28
+  == component 10 == 
+  palNum: 28
+  == component 11 == 
+  palNum: 28
+  == component 12 == 
+  palNum: 28
+  == component 13 == 
+  palNum: 28
+  == component 14 == 
+  palNum: 28
+  == component 15 == 
+  palNum: 28
+  == component 16 == 
+  palNum: 28
+  == component 17 == 
+  palNum: 28
+  == component 18 == 
+  palNum: 28
+  == component 19 == 
+  palNum: 28
+  == component 20 == 
+  palNum: 28
+  == component 21 == 
+  palNum: 28
+  == component 22 == 
+  palNum: 28
+  == component 23 == 
+  palNum: 28
+  == component 24 == 
+  palNum: 28
+  == component 25 == 
+  palNum: 28
+  == component 26 == 
+  palNum: 28
+  == component 27 == 
+  palNum: 28
+  == component 28 == 
+  palNum: 28
+  == component 29 == 
+  palNum: 28
+
+sprite 12
+  == component 0 == 
+  palNum: 30
+  == component 1 == 
+  palNum: 30
+  == component 2 == 
+  palNum: 30
+  == component 3 == 
+  palNum: 30
+  == component 4 == 
+  palNum: 30
+  == component 5 == 
+  palNum: 30
+  == component 6 == 
+  palNum: 30
+  == component 7 == 
+  palNum: 30
+  == component 8 == 
+  palNum: 30
+  == component 9 == 
+  palNum: 30
+  == component 10 == 
+  palNum: 30
+  == component 11 == 
+  palNum: 30
+
+sprite 13
+  == component 0 == 
+  palNum: 31
+  == component 1 == 
+  palNum: 31
+  == component 2 == 
+  palNum: 31
+  == component 3 == 
+  palNum: 31
+  == component 4 == 
+  palNum: 31
+  == component 5 == 
+  palNum: 31
+  == component 6 == 
+  palNum: 31
+  == component 7 == 
+  palNum: 31
+  == component 8 == 
+  palNum: 31
+  == component 9 == 
+  palNum: 31
+
+sprite 14
+  == component 0 == 
+  palNum: 22
+  == component 1 == 
+  palNum: 22
+  == component 2 == 
+  palNum: 22
+
+sprite 15
+  == component 0 == 
+  palNum: 22
+  == component 1 == 
+  palNum: 22
+  == component 2 == 
+  palNum: 22
+  == component 3 == 
+  palNum: 22
+  == component 4 == 
+  palNum: 22
+  == component 5 == 
+  palNum: 22
+  == component 6 == 
+  palNum: 22
+  == component 7 == 
+  palNum: 22
+  == component 8 == 
+  palNum: 22
+  == component 9 == 
+  palNum: 22
+  == component 10 == 
+  palNum: 22
+  == component 11 == 
+  palNum: 22
+
+sprite 16
+  == component 0 == 
+  palNum: 32
+
+sprite 17
+  == component 0 == 
+  palNum: 6
+  == component 1 == 
+  palNum: 6
+
+sprite 18
+  == component 0 == 
+  palNum: 5
+  == component 1 == 
+  palNum: 5
+
+sprite 19
+  == component 0 == 
+  palNum: 4
+  == component 1 == 
+  palNum: 4
+
+sprite 20
+  == component 0 == 
+  palNum: 35
+  == component 1 == 
+  palNum: 35
+  == component 2 == 
+  palNum: 35
+  == component 3 == 
+  palNum: 35
+  == component 4 == 
+  palNum: 35
+  == component 5 == 
+  palNum: 35
+  == component 6 == 
+  palNum: 35
+  == component 7 == 
+  palNum: 35
+  == component 8 == 
+  palNum: 35
+  == component 9 == 
+  palNum: 35
+  == component 10 == 
+  palNum: 35
+  == component 11 == 
+  palNum: 35
+  == component 12 == 
+  palNum: 35
+  == component 13 == 
+  palNum: 35
+  == component 14 == 
+  palNum: 35
+  == component 15 == 
+  palNum: 35
+  == component 16 == 
+  palNum: 35
+  == component 17 == 
+  palNum: 35
+  == component 18 == 
+  palNum: 35
+  == component 19 == 
+  palNum: 35
+  == component 20 == 
+  palNum: 35
+  == component 21 == 
+  palNum: 35
+  == component 22 == 
+  palNum: 35
+  == component 23 == 
+  palNum: 35
+  == component 24 == 
+  palNum: 35
+  == component 25 == 
+  palNum: 35
+  == component 26 == 
+  palNum: 35
+  == component 27 == 
+  palNum: 35
+  == component 28 == 
+  palNum: 35
+  == component 29 == 
+  palNum: 35
+  == component 30 == 
+  palNum: 35
+  == component 31 == 
+  palNum: 35
+  == component 32 == 
+  palNum: 35
+  == component 33 == 
+  palNum: 35
+  == component 34 == 
+  palNum: 35
+  == component 35 == 
+  palNum: 35
+  == component 36 == 
+  palNum: 35
+  == component 37 == 
+  palNum: 35
+  == component 38 == 
+  palNum: 35
+  == component 39 == 
+  palNum: 35
+  == component 40 == 
+  palNum: 35
+  == component 41 == 
+  palNum: 35
+  == component 42 == 
+  palNum: 35
+  == component 43 == 
+  palNum: 35
+  == component 44 == 
+  palNum: 35
+  == component 45 == 
+  palNum: 35
+  == component 46 == 
+  palNum: 35
+  == component 47 == 
+  palNum: 35
+  == component 48 == 
+  palNum: 35
+  == component 49 == 
+  palNum: 35
+  == component 50 == 
+  palNum: 41
+  == component 51 == 
+  palNum: 41
+  == component 52 == 
+  palNum: 41
+  == component 53 == 
+  palNum: 41
+  == component 54 == 
+  palNum: 35
+  == component 55 == 
+  palNum: 35
+  == component 56 == 
+  palNum: 41
+  == component 57 == 
+  palNum: 41
+  == component 58 == 
+  palNum: 41
+  == component 59 == 
+  palNum: 55
+  == component 60 == 
+  palNum: 41
+  == component 61 == 
+  palNum: 41
+  == component 62 == 
+  palNum: 41
+  == component 63 == 
+  palNum: 41
+  == component 64 == 
+  palNum: 41
+  == component 65 == 
+  palNum: 35
+  == component 66 == 
+  palNum: 35
+  == component 67 == 
+  palNum: 55
+  == component 68 == 
+  palNum: 41
+  == component 69 == 
+  palNum: 41
+  == component 70 == 
+  palNum: 41
+  == component 71 == 
+  palNum: 41
+  == component 72 == 
+  palNum: 41
+  == component 73 == 
+  palNum: 37
+  == component 74 == 
+  palNum: 37
+  == component 75 == 
+  palNum: 84
+  == component 76 == 
+  palNum: 80
+  == component 77 == 
+  palNum: 37
+  == component 78 == 
+  palNum: 41
+  == component 79 == 
+  palNum: 35
+  == component 80 == 
+  palNum: 35
+  == component 81 == 
+  palNum: 41
+  == component 82 == 
+  palNum: 41
+  == component 83 == 
+  palNum: 41
+  == component 84 == 
+  palNum: 37
+  == component 85 == 
+  palNum: 66
+  == component 86 == 
+  palNum: 41
+  == component 87 == 
+  palNum: 41
+  == component 88 == 
+  palNum: 37
+  == component 89 == 
+  palNum: 37
+  == component 90 == 
+  palNum: 66
+  == component 91 == 
+  palNum: 41
+  == component 92 == 
+  palNum: 84
+  == component 93 == 
+  palNum: 35
+  == component 94 == 
+  palNum: 35
+  == component 95 == 
+  palNum: 41
+  == component 96 == 
+  palNum: 37
+  == component 97 == 
+  palNum: 41
+  == component 98 == 
+  palNum: 84
+  == component 99 == 
+  palNum: 41
+  == component 100 == 
+  palNum: 41
+  == component 101 == 
+  palNum: 41
+  == component 102 == 
+  palNum: 37
+  == component 103 == 
+  palNum: 37
+  == component 104 == 
+  palNum: 41
+  == component 105 == 
+  palNum: 41
+  == component 106 == 
+  palNum: 55
+  == component 107 == 
+  palNum: 37
+  == component 108 == 
+  palNum: 37
+  == component 109 == 
+  palNum: 41
+  == component 110 == 
+  palNum: 41
+  == component 111 == 
+  palNum: 41
+  == component 112 == 
+  palNum: 35
+  == component 113 == 
+  palNum: 35
+  == component 114 == 
+  palNum: 41
+  == component 115 == 
+  palNum: 41
+  == component 116 == 
+  palNum: 41
+  == component 117 == 
+  palNum: 41
+  == component 118 == 
+  palNum: 41
+  == component 119 == 
+  palNum: 41
+  == component 120 == 
+  palNum: 41
+  == component 121 == 
+  palNum: 41
+  == component 122 == 
+  palNum: 41
+  == component 123 == 
+  palNum: 41
+  == component 124 == 
+  palNum: 41
+  == component 125 == 
+  palNum: 41
+  == component 126 == 
+  palNum: 41
+  == component 127 == 
+  palNum: 35
+  == component 128 == 
+  palNum: 35
+  == component 129 == 
+  palNum: 41
+  == component 130 == 
+  palNum: 41
+  == component 131 == 
+  palNum: 37
+  == component 132 == 
+  palNum: 37
+  == component 133 == 
+  palNum: 84
+  == component 134 == 
+  palNum: 35
+  == component 135 == 
+  palNum: 35
+  == component 136 == 
+  palNum: 41
+  == component 137 == 
+  palNum: 41
+  == component 138 == 
+  palNum: 37
+  == component 139 == 
+  palNum: 37
+  == component 140 == 
+  palNum: 37
+  == component 141 == 
+  palNum: 37
+  == component 142 == 
+  palNum: 37
+  == component 143 == 
+  palNum: 37
+  == component 144 == 
+  palNum: 37
+  == component 145 == 
+  palNum: 37
+  == component 146 == 
+  palNum: 37
+  == component 147 == 
+  palNum: 37
+  == component 148 == 
+  palNum: 41
+  == component 149 == 
+  palNum: 41
+  == component 150 == 
+  palNum: 41
+  == component 151 == 
+  palNum: 37
+  == component 152 == 
+  palNum: 37
+  == component 153 == 
+  palNum: 37
+  == component 154 == 
+  palNum: 37
+  == component 155 == 
+  palNum: 37
+  == component 156 == 
+  palNum: 35
+  == component 157 == 
+  palNum: 35
+  == component 158 == 
+  palNum: 41
+  == component 159 == 
+  palNum: 37
+  == component 160 == 
+  palNum: 37
+  == component 161 == 
+  palNum: 37
+  == component 162 == 
+  palNum: 37
+  == component 163 == 
+  palNum: 37
+  == component 164 == 
+  palNum: 41
+  == component 165 == 
+  palNum: 41
+  == component 166 == 
+  palNum: 80
+  == component 167 == 
+  palNum: 66
+  == component 168 == 
+  palNum: 41
+  == component 169 == 
+  palNum: 41
+  == component 170 == 
+  palNum: 41
+  == component 171 == 
+  palNum: 66
+  == component 172 == 
+  palNum: 35
+  == component 173 == 
+  palNum: 35
+  == component 174 == 
+  palNum: 41
+  == component 175 == 
+  palNum: 41
+  == component 176 == 
+  palNum: 80
+  == component 177 == 
+  palNum: 41
+  == component 178 == 
+  palNum: 41
+  == component 179 == 
+  palNum: 41
+  == component 180 == 
+  palNum: 84
+  == component 181 == 
+  palNum: 84
+  == component 182 == 
+  palNum: 41
+  == component 183 == 
+  palNum: 35
+  == component 184 == 
+  palNum: 35
+  == component 185 == 
+  palNum: 80
+  == component 186 == 
+  palNum: 41
+  == component 187 == 
+  palNum: 66
+  == component 188 == 
+  palNum: 41
+  == component 189 == 
+  palNum: 37
+  == component 190 == 
+  palNum: 41
+  == component 191 == 
+  palNum: 41
+  == component 192 == 
+  palNum: 80
+  == component 193 == 
+  palNum: 37
+  == component 194 == 
+  palNum: 37
+  == component 195 == 
+  palNum: 41
+  == component 196 == 
+  palNum: 41
+  == component 197 == 
+  palNum: 41
+  == component 198 == 
+  palNum: 37
+  == component 199 == 
+  palNum: 37
+  == component 200 == 
+  palNum: 84
+  == component 201 == 
+  palNum: 55
+  == component 202 == 
+  palNum: 35
+  == component 203 == 
+  palNum: 35
+  == component 204 == 
+  palNum: 55
+  == component 205 == 
+  palNum: 41
+  == component 206 == 
+  palNum: 41
+  == component 207 == 
+  palNum: 37
+  == component 208 == 
+  palNum: 41
+  == component 209 == 
+  palNum: 84
+  == component 210 == 
+  palNum: 80
+  == component 211 == 
+  palNum: 35
+  == component 212 == 
+  palNum: 35
+  == component 213 == 
+  palNum: 41
+  == component 214 == 
+  palNum: 41
+  == component 215 == 
+  palNum: 55
+  == component 216 == 
+  palNum: 80
+  == component 217 == 
+  palNum: 80
+  == component 218 == 
+  palNum: 37
+  == component 219 == 
+  palNum: 41
+  == component 220 == 
+  palNum: 55
+  == component 221 == 
+  palNum: 41
+  == component 222 == 
+  palNum: 41
+  == component 223 == 
+  palNum: 41
+  == component 224 == 
+  palNum: 41
+  == component 225 == 
+  palNum: 37
+  == component 226 == 
+  palNum: 35
+  == component 227 == 
+  palNum: 35
+  == component 228 == 
+  palNum: 41
+  == component 229 == 
+  palNum: 37
+  == component 230 == 
+  palNum: 37
+  == component 231 == 
+  palNum: 37
+  == component 232 == 
+  palNum: 41
+  == component 233 == 
+  palNum: 41
+  == component 234 == 
+  palNum: 37
+  == component 235 == 
+  palNum: 37
+  == component 236 == 
+  palNum: 55
+  == component 237 == 
+  palNum: 37
+  == component 238 == 
+  palNum: 37
+  == component 239 == 
+  palNum: 84
+  == component 240 == 
+  palNum: 35
+  == component 241 == 
+  palNum: 35
+  == component 242 == 
+  palNum: 41
+  == component 243 == 
+  palNum: 41
+  == component 244 == 
+  palNum: 41
+  == component 245 == 
+  palNum: 37
+  == component 246 == 
+  palNum: 41
+  == component 247 == 
+  palNum: 41
+  == component 248 == 
+  palNum: 37
+  == component 249 == 
+  palNum: 84
+  == component 250 == 
+  palNum: 41
+  == component 251 == 
+  palNum: 41
+  == component 252 == 
+  palNum: 35
+  == component 253 == 
+  palNum: 35
+  == component 254 == 
+  palNum: 84
+  == component 255 == 
+  palNum: 41
+  == component 256 == 
+  palNum: 41
+  == component 257 == 
+  palNum: 41
+  == component 258 == 
+  palNum: 41
+  == component 259 == 
+  palNum: 35
+  == component 260 == 
+  palNum: 35
+  == component 261 == 
+  palNum: 35
+  == component 262 == 
+  palNum: 35
+  == component 263 == 
+  palNum: 35
+  == component 264 == 
+  palNum: 35
+  == component 265 == 
+  palNum: 35
+  == component 266 == 
+  palNum: 35
+  == component 267 == 
+  palNum: 35
+  == component 268 == 
+  palNum: 35
+  == component 269 == 
+  palNum: 35
+  == component 270 == 
+  palNum: 35
+  == component 271 == 
+  palNum: 35
+  == component 272 == 
+  palNum: 35
+  == component 273 == 
+  palNum: 35
+  == component 274 == 
+  palNum: 35
+  == component 275 == 
+  palNum: 35
+  == component 276 == 
+  palNum: 35
+  == component 277 == 
+  palNum: 35
+  == component 278 == 
+  palNum: 35
+  == component 279 == 
+  palNum: 35
+  == component 280 == 
+  palNum: 35
+  == component 281 == 
+  palNum: 35
+  == component 282 == 
+  palNum: 35
+  == component 283 == 
+  palNum: 35
+  == component 284 == 
+  palNum: 35
+  == component 285 == 
+  palNum: 35
+  == component 286 == 
+  palNum: 35
+  == component 287 == 
+  palNum: 35
+  == component 288 == 
+  palNum: 35
+  == component 289 == 
+  palNum: 35
+  == component 290 == 
+  palNum: 35
+  == component 291 == 
+  palNum: 35
+  == component 292 == 
+  palNum: 35
+  == component 293 == 
+  palNum: 35
+  == component 294 == 
+  palNum: 35
+  == component 295 == 
+  palNum: 35
+  == component 296 == 
+  palNum: 35
+  == component 297 == 
+  palNum: 35
+  == component 298 == 
+  palNum: 35
+  == component 299 == 
+  palNum: 35
+  == component 300 == 
+  palNum: 35
+  == component 301 == 
+  palNum: 35
+  == component 302 == 
+  palNum: 35
+  == component 303 == 
+  palNum: 35
+  == component 304 == 
+  palNum: 35
+
+sprite 21
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 22
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 23
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 24
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 25
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+
+sprite 26
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 27
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 28
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 29
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 30
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 31
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 32
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 33
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 34
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 35
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 36
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 37
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+
+sprite 38
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 39
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 40
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 41
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+  == component 6 == 
+  palNum: 32
+
+sprite 42
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 43
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+
+sprite 44
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 45
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 46
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+
+sprite 47
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 48
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 49
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 50
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 51
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 52
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 53
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 54
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 55
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 56
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 57
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 58
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 59
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 60
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 61
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 62
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 63
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+  == component 6 == 
+  palNum: 32
+
+sprite 64
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 65
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 66
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 67
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 68
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+
+sprite 69
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 70
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 71
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+  == component 6 == 
+  palNum: 32
+
+sprite 72
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 73
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 74
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+  == component 6 == 
+  palNum: 32
+
+sprite 75
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 76
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 77
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 78
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 79
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 80
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 81
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+  == component 6 == 
+  palNum: 32
+
+sprite 82
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 83
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 84
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 85
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 86
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 87
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 88
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 89
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 90
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+
+sprite 91
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 92
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 93
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 94
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 95
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+  == component 5 == 
+  palNum: 32
+
+sprite 96
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 97
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 98
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 99
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 100
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 101
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 102
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 103
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 104
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 105
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 106
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 107
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 108
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 109
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 110
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 111
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 112
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+
+sprite 113
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+
+sprite 114
+  == component 0 == 
+  palNum: 32
+  == component 1 == 
+  palNum: 32
+  == component 2 == 
+  palNum: 32
+  == component 3 == 
+  palNum: 32
+  == component 4 == 
+  palNum: 32
+
+sprite 115
+  == component 0 == 
+  palNum: 22
+
+sprite 116
+  == component 0 == 
+  palNum: 22
+
+sprite 117
+  == component 0 == 
+  palNum: 22
+
+sprite 118
+  == component 0 == 
+  palNum: 22
+
+sprite 119
+  == component 0 == 
+  palNum: 22
+
+sprite 120
+  == component 0 == 
+  palNum: 22
+
+sprite 121
+  == component 0 == 
+  palNum: 22
+
+sprite 122
+  == component 0 == 
+  palNum: 22
+
+sprite 123
+  == component 0 == 
+  palNum: 22
+
+sprite 124
+  == component 0 == 
+  palNum: 22
+
+sprite 125
+  == component 0 == 
+  palNum: 22
+
+sprite 126
+  == component 0 == 
+  palNum: 22
+
+sprite 127
+  == component 0 == 
+  palNum: 22
+
+sprite 128
+  == component 0 == 
+  palNum: 22
+
+sprite 129
+  == component 0 == 
+  palNum: 22
+
+sprite 130
+  == component 0 == 
+  palNum: 22
+
+sprite 131
+  == component 0 == 
+  palNum: 22
+
+sprite 132
+  == component 0 == 
+  palNum: 22
+
+sprite 133
+  == component 0 == 
+  palNum: 22
+
+sprite 134
+  == component 0 == 
+  palNum: 22
+
+sprite 135
+  == component 0 == 
+  palNum: 22
+
+sprite 136
+  == component 0 == 
+  palNum: 27
+
+sprite 137
+  == component 0 == 
+  palNum: 25
+
+sprite 138
+  == component 0 == 
+  palNum: 26
+
+sprite 139
+  == component 0 == 
+  palNum: 34
+
+sprite 140
+  == component 0 == 
+  palNum: 33
+
+sprite 141
+  == component 0 == 
+  palNum: 34
+
+sprite 142
+  == component 0 == 
+  palNum: 36
+
+sprite 143
+  == component 0 == 
+  palNum: 36
+
+sprite 144
+  == component 0 == 
+  palNum: 36
+
+sprite 145
+  == component 0 == 
+  palNum: 36
+
+sprite 146
+  == component 0 == 
+  palNum: 36
+
+sprite 147
+  == component 0 == 
+  palNum: 36
+
+sprite 148
+  == component 0 == 
+  palNum: 36
+
+sprite 149
+  == component 0 == 
+  palNum: 36
+
+sprite 150
+  == component 0 == 
+  palNum: 36
+
+sprite 151
+  == component 0 == 
+  palNum: 22
+
+sprite 152
+  == component 0 == 
+  palNum: 22
+
+sprite 153
+  == component 0 == 
+  palNum: 22
+
+sprite 154
+  == component 0 == 
+  palNum: 22
+
+sprite 155
+  == component 0 == 
+  palNum: 22
+
+sprite 156
+  == component 0 == 
+  palNum: 22
+
+sprite 157
+  == component 0 == 
+  palNum: 98
+
+sprite 158
+  == component 0 == 
+  palNum: 98
+
+sprite 159
+  == component 0 == 
+  palNum: 22
+
+sprite 160
+  == component 0 == 
+  palNum: 22
+
+sprite 161
+  == component 0 == 
+  palNum: 22
+
+sprite 162
+  == component 0 == 
+  palNum: 22
+
+sprite 163
+  == component 0 == 
+  palNum: 22
+
+sprite 164
+  == component 0 == 
+  palNum: 22
+
+sprite 165
+  == component 0 == 
+  palNum: 22
+
+sprite 166
+  == component 0 == 
+  palNum: 22
+
+sprite 167
+  == component 0 == 
+  palNum: 98
+
+sprite 168
+  == component 0 == 
+  palNum: 98
+
+sprite 169
+  == component 0 == 
+  palNum: 98
+
+sprite 170
+  == component 0 == 
+  palNum: 98
+
+sprite 171
+  == component 0 == 
+  palNum: 98
+
+sprite 172
+  == component 0 == 
+  palNum: 98
+
+sprite 173
+  == component 0 == 
+  palNum: 98
+
+sprite 174
+  == component 0 == 
+  palNum: 98
+
+sprite 175
+  == component 0 == 
+  palNum: 98
+
+sprite 176
+  == component 0 == 
+  palNum: 22
+
+sprite 177
+  == component 0 == 
+  palNum: 22
+
+sprite 178
+  == component 0 == 
+  palNum: 22
+
+sprite 179
+  == component 0 == 
+  palNum: 99
+
+sprite 180
+  == component 0 == 
+  palNum: 99
+
+sprite 181
+  == component 0 == 
+  palNum: 99
+
+sprite 182
+  == component 0 == 
+  palNum: 97
+
+sprite 183
+  == component 0 == 
+  palNum: 97
+
+sprite 184
+  == component 0 == 
+  palNum: 97
+
+sprite 185
+  == component 0 == 
+  palNum: 97
+
+sprite 186
+  == component 0 == 
+  palNum: 97
+
+sprite 187
+  == component 0 == 
+  palNum: 97
+
+sprite 188
+  == component 0 == 
+  palNum: 97
+
+sprite 189
+  == component 0 == 
+  palNum: 97
+
+sprite 190
+  == component 0 == 
+  palNum: 97
+
+sprite 191
+  == component 0 == 
+  palNum: 97
+
+sprite 192
+  == component 0 == 
+  palNum: 97
+
+sprite 193
+  == component 0 == 
+  palNum: 97
+
+sprite 194
+  == component 0 == 
+  palNum: 97
+
+sprite 195
+  == component 0 == 
+  palNum: 97
+

@@ -1,0 +1,15 @@
+# sheet 30, sprite 181, palette 99
+
+[Component_0]
+dstXOffset=0
+dstYOffset=-4
+# w=28
+# h=8
+w=32
+h=8
+texpage=0x18
+clut=0x26FE
+srcX=0x28
+srcY=0x90
+dummy=0x0
+

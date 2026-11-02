@@ -1,0 +1,17 @@
+# sheet 30, item 160, palette 22
+
+[Component_0]
+dstXOffset=0
+dstYOffset=-4
+# w=24
+# h=8
+w=32
+h=8
+texpage=0x15
+clut=0x3E
+# srcX=0x30
+# srcY=0x88
+srcX=0xC0
+srcY=0x08
+dummy=0x0
+

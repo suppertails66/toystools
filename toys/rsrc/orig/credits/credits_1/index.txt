@@ -1,0 +1,6 @@
+[Properties]
+numDefs=1
+
+[Def_0]
+name=item0.txt
+
