@@ -219,7 +219,8 @@ autoKerningOffset=-2
 -1=a/c/d/e/é/g/j/m/n/o/p/q/s/u/v/w/x/y
 
 [AutoKerningTuneSym_R_L]
--1=b/h/i/j/k/l/m/n/r/u/v/w/x/y/z
+-1=j/u
+-2=v/w/x/y
 
 [AutoKerningTuneSym_S_L]
 -1=j/v/w/x
