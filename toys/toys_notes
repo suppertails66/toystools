@@ -128,6 +128,7 @@ data itself is 2b LE control codes and literal ids?
   80079108 = lab reputation
              (plot progression counter)
 8007910C = current player money
+8007911C = flags for cutscenes that have been seen on current file
 800796BE = half: x-position of final digit of last number printed?
 8007A698 = countdown timer for movement delay on overworld action resolution
 8007A704 = countdown timer for "final delay" on overworld action resolution
@@ -582,3 +583,13 @@ phase 5:
 黒色火薬の調達３ = 永久磁石 at eastern mine (setting off electronics revolution)
 汲水ポンプの作成１ = patrick mine
 
+== unused stuff notes ==
+
+- to replace first two scenes in scene viewer with unused tutorials,
+  change half at 80032F80 (in main exe) from 0x0002 to 0x0000.
+  also set word at 0x8007911C to 0x3FFFF to unlock all cutscenes if needed.
+  (and of course the scene viewer itself has to be unlocked, which i haven't
+  bothered to look up the conditions for)
+  (also cuts off final two entries, but whatever)
+
+- 232 = portrait sprite sheet
